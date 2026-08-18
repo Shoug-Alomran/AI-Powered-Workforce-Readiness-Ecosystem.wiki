@@ -28,7 +28,7 @@ Students can:
 - Track job applications
 - Submit certificates for verification
 
-### 🏢 Employers
+### Employers
 Employers can:
 
 - Publish job opportunities
