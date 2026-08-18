@@ -76,7 +76,7 @@ This allows universities to respond to changing workforce requirements using evi
 
 ---
 
-### 🛡️ Administration Portal
+### Administration Portal
 
 The Administration Portal provides governance and oversight across Fursah.
 
